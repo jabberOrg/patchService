@@ -1,0 +1,4 @@
+# Hashes are of the exact bytes: keep LF line endings on every checkout,
+# whatever core.autocrlf says, or the manifest and the directive will not match.
+* text=auto eol=lf
+*.bpm binary

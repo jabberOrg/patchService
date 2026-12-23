@@ -1,14 +1,14 @@
-# VS Code
+# Build output (tools/build-inline.js)
+/dist/
+
+# Editors and OS files
 .vscode/
 *.code-workspace
-
-# OS files
 Thumbs.db
 Desktop.ini
+.DS_Store
 
 # Logs and temp files
 *.log
 *.tmp
-*.temp
-*.swp
-/_refs/*
+node_modules/

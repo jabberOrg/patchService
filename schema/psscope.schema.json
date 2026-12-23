@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/joshbooker/patchService/schema/psscope.schema.json",
+  "title": "patchService scope rule",
+  "description": "Long Description of a User Defined Code of type PSSCOPE. One code is one rule saying where patches load. A rule applies when the app matches AND (layer is empty OR the app was opened with one of those layers) AND (group and user are both empty OR the user is in one of those security groups OR is one of those users). Every active rule that applies adds its files. Clear Active on the code to switch the rule off.",
+  "type": "object",
+  "required": ["app"],
+  "additionalProperties": false,
+  "properties": {
+    "app": {
+      "title": "Apps",
+      "description": "App IDs the rule covers, for example Erp.UI.AbcCodeEntry. A trailing * matches a prefix: Erp.UI.PO* covers every app whose ID starts with Erp.UI.PO.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "pattern": "^[^,;=\\s]+$" }
+    },
+    "layer": {
+      "title": "Layers",
+      "description": "Only when the app is opened with one of these layers. Empty: the base app and every layer.",
+      "type": "array",
+      "uniqueItems": true,
+      "default": [],
+      "items": { "type": "string", "minLength": 1, "pattern": "^[^,;=]+$" }
+    },
+    "group": {
+      "title": "Security groups",
+      "description": "Only for users in one of these security groups (group IDs), or named in user. Both empty: every user.",
+      "type": "array",
+      "uniqueItems": true,
+      "default": [],
+      "items": { "type": "string", "minLength": 1, "pattern": "^[^,;=~]+$" }
+    },
+    "user": {
+      "title": "Users",
+      "description": "Only for these user IDs, or members of a group in group. Both empty: every user.",
+      "type": "array",
+      "uniqueItems": true,
+      "default": [],
+      "items": { "type": "string", "minLength": 1, "pattern": "^[^,;=~\\s]+$" }
+    },
+    "patches": {
+      "title": "Patch files",
+      "description": "File names from the manifest to load. Named files load even if the manifest marks them \"enabled\": false. Empty: the manifest's default set (every entry not marked \"enabled\": false).",
+      "type": "array",
+      "uniqueItems": true,
+      "default": [],
+      "items": { "type": "string", "pattern": "^[^/\\\\:,;=]+\\.(js|css)$" }
+    },
+    "preview": {
+      "title": "Also in App Studio Preview",
+      "description": "Testing only. Leave off while layers of the app are edited with a tool that saves layers through the API (epiDev): such a tool reads the app the way Preview does and can save the bootstrap into the layer.",
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "examples": [
+    { "app": ["Erp.UI.AbcCodeEntry"] },
+    { "app": ["Erp.UI.POEntry", "Erp.UI.POTracker"], "patches": ["reportPreviewFileName.js"] },
+    { "app": ["Erp.UI.AbcCodeEntry"], "layer": ["SANDBOX2"], "group": ["RECEIVING"], "patches": ["eventLogger.js"], "preview": true }
+  ]
+}

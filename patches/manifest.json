@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "name": "lateLocaleEventReplayPatch.js",
+      "order": 10,
+      "sha256": "fc6f904e5733ff582ef7fe18d478ae3ceba2404bcd8b4ff290995efffa79f14a",
+      "enabled": false
+    },
+    {
+      "name": "reportPreviewFileName.js",
+      "order": 30,
+      "sha256": "eacc975a8e5b851ea0cad9c61bdbebdb39247ffa7f88499d7a6f371b2a694555",
+      "requires": [
+        {
+          "type": "directive",
+          "id": "Ice.BO.SysMonitor.GetMonitorDataKeepIdleTime/post/ReportPdfFileNameMonitor",
+          "source": "server/deps/ReportPdfFileNameMonitor.cs",
+          "note": "Optional. Puts a document name (for example PO_1234) in RptDescription of the report row the browser reads; one line per report. One Custom Code step; reads Ice.SysTaskParam only. Without it the tab and file are named after the report's description (for example \"Purchase Order.pdf\")."
+        }
+      ]
+    },
+    {
+      "name": "reportFastCheck.js",
+      "order": 40,
+      "sha256": "beb965a1ffa52b1275bbbca64c2208ab722b34b0188c60a11d457ff8e3ea31a6"
+    },
+    {
+      "name": "codeEditorTextArea.js",
+      "order": 50,
+      "sha256": "1bac8ccbdc1eb7e83202fe05d733527311fb34e101f69092c7ae2df17b96dd70",
+      "enabled": false
+    },
+    {
+      "name": "menuSearchAfterLoad.js",
+      "order": 60,
+      "sha256": "51280d642e15846fe5b506b8c5e2116478299eeba5e7a5f3e6cbb69494343600"
+    },
+    {
+      "name": "eventLogger.js",
+      "sha256": "6ec4372a3dd7444d59f4165a4e55728ffb2269107224f63e55e09f9f14791b25",
+      "enabled": false
+    },
+    {
+      "name": "patchHelperPatch.js",
+      "sha256": "a6bcc78f938037800625bb56200b0116f3b5d0d00ebe8858b9940f265677b7a2",
+      "enabled": false
+    }
+  ]
+}

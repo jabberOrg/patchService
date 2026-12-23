@@ -1,0 +1,189 @@
+<BpMethodDataSet xmlns="http://www.epicor.com/Ice/300/BO/BpMethod/BpMethod">
+  <xs:schema id="BpMethodDataSet" targetNamespace="http://www.epicor.com/Ice/300/BO/BpMethod/BpMethod" xmlns:mstns="http://www.epicor.com/Ice/300/BO/BpMethod/BpMethod" xmlns="http://www.epicor.com/Ice/300/BO/BpMethod/BpMethod" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+    <xs:element name="BpMethodDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:IsMain="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="BpMethod" msprop:SchemaName="Ice">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Source" msprop:Format="x(2)" type="xs:string" />
+                <xs:element name="BpMethodCode" msprop:Like="BpMethod.BpMethodCode" msprop:Format="x(150)" type="xs:string" />
+                <xs:element name="SystemCode" msprop:Format="x(8)" type="xs:string" minOccurs="0" />
+                <xs:element name="ObjectNS" msprop:Format="x(30)" type="xs:string" minOccurs="0" />
+                <xs:element name="BusinessObject" msprop:Format="x(50)" type="xs:string" minOccurs="0" />
+                <xs:element name="Name" msprop:Format="x(50)" type="xs:string" minOccurs="0" />
+                <xs:element name="Description" msprop:Format="x(100)" type="xs:string" minOccurs="0" />
+                <xs:element name="Version" msprop:Format="x(50)" type="xs:string" minOccurs="0" />
+                <xs:element name="HasRootTransaction" type="xs:boolean" minOccurs="0" />
+                <xs:element name="SignatureStatus" type="xs:int" minOccurs="0" />
+                <xs:element name="Disabled" type="xs:boolean" minOccurs="0" />
+                <xs:element name="SystemFlag" msprop:ReadOnly="True" type="xs:boolean" minOccurs="0" />
+                <xs:element name="SysRevID" msprop:SystemColumn="True" msprop:Format="&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9" type="xs:long" minOccurs="0" />
+                <xs:element name="SysRowID" msdata:DataType="System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e" msprop:SystemColumn="True" msprop:Format="X(36)" type="xs:string" minOccurs="0" />
+                <xs:element name="DebugMode" type="xs:boolean" minOccurs="0" />
+                <xs:element name="DumpSources" type="xs:boolean" minOccurs="0" />
+                <xs:element name="AdvTracing" type="xs:boolean" minOccurs="0" />
+                <xs:element name="HasOutdatedDirectives" msprop:External="True" type="xs:boolean" minOccurs="0" />
+                <xs:element name="HasPreProcessing" msprop:External="True" type="xs:boolean" minOccurs="0" />
+                <xs:element name="HasBaseProcessing" msprop:External="True" type="xs:boolean" minOccurs="0" />
+                <xs:element name="HasPostProcessing" msprop:External="True" type="xs:boolean" minOccurs="0" />
+                <xs:element name="IsMDRSEnabled" msprop:External="True" type="xs:boolean" minOccurs="0" />
+                <xs:element name="BitFlag" msdata:Caption="Bit Flag" msprop:External="True" msprop:SystemColumn="True" msprop:ReadOnly="True" type="xs:int" minOccurs="0" />
+                <xs:element name="RowMod" msprop:External="True" msprop:SystemColumn="True" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="BpArgument" msprop:SchemaName="Ice">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Source" msprop:Format="x(2)" type="xs:string" />
+                <xs:element name="BpMethodCode" msprop:Like="BpMethod.BpMethodCode" msprop:Format="x(150)" type="xs:string" />
+                <xs:element name="Order" msprop:Format="&gt;&gt;&gt;&gt;&gt;9" type="xs:int" />
+                <xs:element name="BpArgumentName" msprop:Format="x(50)" type="xs:string" minOccurs="0" />
+                <xs:element name="Type" msprop:Format="x(256)" type="xs:string" minOccurs="0" />
+                <xs:element name="Direction" msprop:Format="x(50)" type="xs:string" minOccurs="0" />
+                <xs:element name="TypeInfo" msprop:Format="x(16000)" type="xs:string" minOccurs="0" />
+                <xs:element name="SystemFlag" msprop:ReadOnly="True" type="xs:boolean" minOccurs="0" />
+                <xs:element name="SysRevID" msprop:SystemColumn="True" msprop:Format="&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9" type="xs:long" minOccurs="0" />
+                <xs:element name="SysRowID" msdata:DataType="System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e" msprop:SystemColumn="True" msprop:Format="X(36)" type="xs:string" minOccurs="0" />
+                <xs:element name="BitFlag" msdata:Caption="Bit Flag" msprop:External="True" msprop:SystemColumn="True" msprop:ReadOnly="True" type="xs:int" minOccurs="0" />
+                <xs:element name="RowMod" msprop:External="True" msprop:SystemColumn="True" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="BpDirective" msprop:SchemaName="Ice">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="DirectiveID" msdata:DataType="System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e" type="xs:string" />
+                <xs:element name="Source" type="xs:string" minOccurs="0" />
+                <xs:element name="BpMethodCode" msprop:Like="BpMethod.BpMethodCode" msprop:Format="x(150)" type="xs:string" minOccurs="0" />
+                <xs:element name="DirectiveType" msprop:Format="9" type="xs:int" minOccurs="0" />
+                <xs:element name="Name" msprop:Format="x(50)" type="xs:string" minOccurs="0" />
+                <xs:element name="Order" type="xs:int" minOccurs="0" />
+                <xs:element name="IsEnabled" type="xs:boolean" minOccurs="0" />
+                <xs:element name="ReenterMax" type="xs:int" minOccurs="0" />
+                <xs:element name="PreventDeadloops" type="xs:boolean" minOccurs="0" />
+                <xs:element name="VisibilityScope" type="xs:int" minOccurs="0" />
+                <xs:element name="Company" msprop:Like="Company.Company" msprop:Format="x(8)" type="xs:string" minOccurs="0" />
+                <xs:element name="DirectiveGroup" msprop:Format="x(100)" type="xs:string" minOccurs="0" />
+                <xs:element name="IsUpToDate" type="xs:boolean" minOccurs="0" />
+                <xs:element name="CGCCode" msprop:Format="x(8)" type="xs:string" minOccurs="0" />
+                <xs:element name="Body" type="xs:string" minOccurs="0" />
+                <xs:element name="Thumbnail" msprop:Format="x(16000)" type="xs:string" minOccurs="0" />
+                <xs:element name="SysRevID" msprop:SystemColumn="True" type="xs:long" minOccurs="0" />
+                <xs:element name="SysRowID" msdata:DataType="System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e" msprop:SystemColumn="True" type="xs:string" minOccurs="0" />
+                <xs:element name="Description" msprop:Format="x(250)" type="xs:string" minOccurs="0" />
+                <xs:element name="IsProtected" msdata:Caption="Protected" type="xs:boolean" minOccurs="0" />
+                <xs:element name="DisplayOrder" msprop:Like="BpDirective.Order" msprop:External="True" type="xs:int" minOccurs="0" />
+                <xs:element name="CompilerDiagnostics" msprop:External="True" msprop:Format="x(16000)" type="xs:string" minOccurs="0" />
+                <xs:element name="BitFlag" msdata:Caption="Bit Flag" msprop:External="True" msprop:SystemColumn="True" msprop:ReadOnly="True" type="xs:int" minOccurs="0" />
+                <xs:element name="RowMod" msprop:External="True" msprop:SystemColumn="True" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+      <xs:unique name="BpMethodPK_BpMethod" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//mstns:BpMethod" />
+        <xs:field xpath="mstns:Source" />
+        <xs:field xpath="mstns:BpMethodCode" />
+      </xs:unique>
+      <xs:unique name="BpArgumentPK_BpArgument" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//mstns:BpArgument" />
+        <xs:field xpath="mstns:Source" />
+        <xs:field xpath="mstns:BpMethodCode" />
+        <xs:field xpath="mstns:Order" />
+      </xs:unique>
+      <xs:unique name="BpDirectivePK_BpDirective" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//mstns:BpDirective" />
+        <xs:field xpath="mstns:DirectiveID" />
+      </xs:unique>
+      <xs:keyref name="BpMethodBpDirective" refer="BpMethodPK_BpMethod">
+        <xs:selector xpath=".//mstns:BpDirective" />
+        <xs:field xpath="mstns:Source" />
+        <xs:field xpath="mstns:BpMethodCode" />
+      </xs:keyref>
+      <xs:keyref name="BpMethodBpArgument" refer="BpMethodPK_BpMethod">
+        <xs:selector xpath=".//mstns:BpArgument" />
+        <xs:field xpath="mstns:Source" />
+        <xs:field xpath="mstns:BpMethodCode" />
+      </xs:keyref>
+    </xs:element>
+  </xs:schema>
+  <BpMethod>
+    <Source>BO</Source>
+    <BpMethodCode>Ice.Lib.MetaFX.GetApp</BpMethodCode>
+    <SystemCode>ICE</SystemCode>
+    <ObjectNS>Lib</ObjectNS>
+    <BusinessObject>MetaFX</BusinessObject>
+    <Name>GetApp</Name>
+    <HasRootTransaction>false</HasRootTransaction>
+    <SignatureStatus>1</SignatureStatus>
+    <Disabled>false</Disabled>
+    <SystemFlag>false</SystemFlag>
+    <SysRevID>0</SysRevID>
+    <SysRowID>9404adbc-f0d4-4fcc-a0fe-6537f1739fcb</SysRowID>
+    <DebugMode>false</DebugMode>
+    <DumpSources>false</DumpSources>
+    <AdvTracing>false</AdvTracing>
+    <HasOutdatedDirectives>false</HasOutdatedDirectives>
+    <HasPreProcessing>false</HasPreProcessing>
+    <HasBaseProcessing>false</HasBaseProcessing>
+    <HasPostProcessing>true</HasPostProcessing>
+    <IsMDRSEnabled>false</IsMDRSEnabled>
+    <BitFlag>0</BitFlag>
+    <RowMod />
+  </BpMethod>
+  <BpArgument>
+    <Source>BO</Source>
+    <BpMethodCode>Ice.Lib.MetaFX.GetApp</BpMethodCode>
+    <Order>0</Order>
+    <BpArgumentName>request</BpArgumentName>
+    <Type>Epicor.MetaFX.Core.Models.EpMetaFxRequest</Type>
+    <Direction>INPUT</Direction>
+    <TypeInfo>{"wellknownType":0,"namespace":"Epicor.MetaFX.Core.Models","name":"EpMetaFxRequest","assembly":"Epicor.MetaFX.Core","options":2,"elementType":null,"genericArguments":null}</TypeInfo>
+    <SystemFlag>false</SystemFlag>
+    <SysRevID>0</SysRevID>
+    <SysRowID>af521e06-4e1e-4c05-ae51-1cb2b5af8293</SysRowID>
+    <BitFlag>0</BitFlag>
+    <RowMod />
+  </BpArgument>
+  <BpArgument>
+    <Source>BO</Source>
+    <BpMethodCode>Ice.Lib.MetaFX.GetApp</BpMethodCode>
+    <Order>1</Order>
+    <BpArgumentName>result</BpArgumentName>
+    <Type>System.Object</Type>
+    <Direction>RETVAL</Direction>
+    <TypeInfo>{"wellknownType":0,"namespace":"System","name":"Object","assembly":null,"options":2,"elementType":null,"genericArguments":null}</TypeInfo>
+    <SystemFlag>false</SystemFlag>
+    <SysRevID>0</SysRevID>
+    <SysRowID>4a96ee3b-f7c6-4c52-a307-99d4b2cae647</SysRowID>
+    <BitFlag>0</BitFlag>
+    <RowMod />
+  </BpArgument>
+  <BpDirective>
+    <DirectiveID>3b0f6a52-7c1e-4d8a-9f43-2c5e8d1b6a70</DirectiveID>
+    <Source>BO</Source>
+    <BpMethodCode>Ice.Lib.MetaFX.GetApp</BpMethodCode>
+    <DirectiveType>3</DirectiveType>
+    <Name>PatchServiceInject</Name>
+    <Order>10</Order>
+    <IsEnabled>true</IsEnabled>
+    <ReenterMax>1000</ReenterMax>
+    <PreventDeadloops>false</PreventDeadloops>
+    <VisibilityScope>0</VisibilityScope>
+    <Company></Company>
+    <DirectiveGroup />
+    <IsUpToDate>true</IsUpToDate>
+    <Body>&lt;DirectiveDefinition2 xmlns="clr-namespace:Ice.Lib.Bpm.Model;assembly=Ice.Lib.Bpm.Shared" xmlns:icbb="clr-namespace:Ice.Contracts.BO.BpMethod;assembly=Ice.Contracts.BO.BpMethod" xmlns:ilbma="clr-namespace:Ice.Lib.Bpm.Model.Actions;assembly=Ice.Lib.Bpm.Shared" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" AdditionalUsings="" Version="3"&gt;&lt;DirectiveDefinition2.AdditionalReferences&gt;&lt;scg:List x:TypeArguments="icbb:ReferencesGroup" Capacity="0" /&gt;&lt;/DirectiveDefinition2.AdditionalReferences&gt;&lt;DirectiveDefinition2.Nodes&gt;&lt;x:Reference&gt;__ReferenceID0&lt;/x:Reference&gt;&lt;/DirectiveDefinition2.Nodes&gt;&lt;DirectiveDefinition2.StartNode&gt;&lt;DirectiveStep Next="{x:Null}" x:Name="__ReferenceID0" DisplayName="Custom Code 1" Id="eb4db60f-5eb0-4bf2-81e7-c0dc631db379"&gt;&lt;DirectiveStep.Action&gt;&lt;ilbma:CustomCodeAction Code="@@CODE@@" ExecutionRule="OnceForAllAffected" Id="0" IsAsync="False" PrimaryTable="" RecordMode="Nothing" TerminateOnError="False" ValidationState="NotConfigured" /&gt;&lt;/DirectiveStep.Action&gt;&lt;DirectiveStep.VisualProperties&gt;&lt;VisualPropertiesStorage&gt;&lt;x:Int64 x:Key="ElementX"&gt;320&lt;/x:Int64&gt;&lt;x:Int64 x:Key="ElementY"&gt;120&lt;/x:Int64&gt;&lt;/VisualPropertiesStorage&gt;&lt;/DirectiveStep.VisualProperties&gt;&lt;/DirectiveStep&gt;&lt;/DirectiveDefinition2.StartNode&gt;&lt;DirectiveDefinition2.Variables&gt;&lt;scg:List x:TypeArguments="DirectiveVariable2" Capacity="0" /&gt;&lt;/DirectiveDefinition2.Variables&gt;&lt;DirectiveDefinition2.VisualProperties&gt;&lt;VisualPropertiesStorage&gt;&lt;x:Int64 x:Key="ElementX"&gt;10&lt;/x:Int64&gt;&lt;x:Int64 x:Key="ElementY"&gt;10&lt;/x:Int64&gt;&lt;LinkProperties x:Key="ExitLink" DestinationConnectorId="1" SourceConnectorId="4"&gt;&lt;LinkProperties.Points&gt;&lt;Point&gt;74,62&lt;/Point&gt;&lt;Point&gt;415,120&lt;/Point&gt;&lt;/LinkProperties.Points&gt;&lt;/LinkProperties&gt;&lt;/VisualPropertiesStorage&gt;&lt;/DirectiveDefinition2.VisualProperties&gt;&lt;/DirectiveDefinition2&gt;</Body>
+    <SysRevID>0</SysRevID>
+    <SysRowID>a1fb4772-e296-4d64-a721-fc7d1c33e795</SysRowID>
+    <Description />
+    <IsProtected>false</IsProtected>
+    <DisplayOrder>10</DisplayOrder>
+    <CompilerDiagnostics />
+    <BitFlag>0</BitFlag>
+    <RowMod />
+  </BpDirective>
+</BpMethodDataSet>

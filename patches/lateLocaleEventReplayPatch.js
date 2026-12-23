@@ -11,7 +11,7 @@ patchService({
       instance.broadcast("EP_EVENT_LOCALE_LOADED");
 
       console.log(
-        "Application Studio New button wizard fix applied"
+        "[lateLocaleEventReplayPatch] replayed EP_EVENT_LOCALE_LOADED (Application Studio New button wizard fix)"
       );
     }, 0);
   }
